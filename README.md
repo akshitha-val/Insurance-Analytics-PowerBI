@@ -50,6 +50,3 @@ These policies will also have a guaranteed level premium, and your coverage amou
 ## About the Maintainer
 
 This project is currently maintained by Shabnam Rani, a Business Analyst with 2+ years of professional experience in insurance and risk domains. Shabnam specializes in leveraging BI tools like Power BI to drive insights and optimize workflows.
-
-*   **Email:** shabnamr214@gmail.com
-*   **LinkedIn:** https://www.linkedin.com/in/shabnam-rani-61191b15a
