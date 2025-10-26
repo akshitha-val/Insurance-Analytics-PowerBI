@@ -22,4 +22,31 @@ These policies will also have a guaranteed level premium, and your coverage amou
 
 
                                                               Methodology
-1
+1. Start
+2. Integrating data source with power query
+3. Querying data onto the navigator
+4. Editing the queries on the table
+5. Shaping the data according to requirements
+6. Merging queries from different tables
+7. Creating visuals (charts, graphs, maps, etc) using different metrics in the table
+8. Loading the Report onto the Power BI Desktop
+
+
+
+                                                 Creating measures using DAX (Data Analysis Expressions)
+1.	non smokers = CALCULATE([total insurance policy],POLICY[smoker]=0)
+
+2.	smokers = CALCULATE([total insurance policy],POLICY[smoker]=1)
+
+3.	TOTAL CHARGES = SUM(POLICY[charges])
+
+4.	TOTAL INSURANCE CLAIM POLICY = CALCULATE([total insurance policy],POLICY[insuranceclaim]=1)
+
+5.	total insurance policy = COUNT(POLICY[insurance policy_id])
+
+6.	TOTAL NON INSURANCE CLAIM POLICY = CALCULATE([total insurance policy],POLICY[insuranceclaim]=0)
+
+
+## About the Maintainer
+
+This project is currently maintained by Shabnam Rani, a Business Analyst with 2+ years of professional experience in insurance and risk domains. Shabnam specializes in leveraging BI tools like Power BI to drive insights and optimize workflows.
